@@ -8,9 +8,9 @@
 # Tournament and VRS info
 
 - Tournament VRS Tier - VRS Tier 2 
-- VRS publication date used for Seeding: October 2026
+- VRS publication date used for Seeding: December 2026
 - Registration: first-come, first-served
-- Entry Fee: 2000 USD
+- Entry Fee: 500 EUR
 
 # Ranked Stages
 - An official application will be submitted to HLTV.org for VRS inclusion. Please note that HLTV.org makes the final decision on which matches count towards the ranking.
@@ -18,8 +18,8 @@
 # Tournament Format
 Tournament contains following stages:
 
-- Main Event Group Stage - 16  teams (Online - 27th of October - 28th of October - 4 GSL BO3 Groups. Best 2 teams from each group advance to the play-off stage)
-- Main Event Play-off Stage - Best 8 teams from Main Event Group Stage (LAN - 29th of October - 31st of October - Single Elimination BO3 with 3rd place decider)
+- Main Event Group Stage - 16  teams (Online - 24th of December - 25th of December - 4 GSL BO3 Groups. Best 2 teams from each group advance to the play-off stage)
+- Main Event Play-off Stage - Best 8 teams from Main Event Group Stage (Online - 26th of December - 27th of December - Single Elimination BO3)
   
 # Prize Pool
 
@@ -27,25 +27,22 @@ Total Prize Pool of Main event is 15 000 USD if 16 teams registred
 
 | Place | Prize |
 | --- | --- |
-|1 st place | 8 000 USD |
-| 2nd place | 4 000 USD |
-| 3rd place | 2 000 USD |
-| 4th place | 1 000 USD |
+|1 st place | 3 000 EUR |
+| 2nd place | 1 000 EUR |
+| 3rd place | 500 EUR |
 
-Total Prize Pool of Main event is 6 000 USD if 8 teams registred
+Total Prize Pool of Main event is 2500 EUR if 8 teams registred
 
 | Place | Prize |
 | --- | --- |
-|1 st place | 3 000 USD |
-| 2nd place | 1 500 USD |
-| 3rd place | 1 000 USD |
-| 4th place | 500 USD |
+|1 st place | 1250 EUR |
+| 2nd place | 625 EUR |
+| 3rd place | 325 EUR |
 
 
 # Visa/Location
 
-Location: Europe (Online) for online part of tournament, Moscow (Russia) for LAN part of tournament
-- Please note that travel support/accommodation is not provided for LAN stage
+Location: Europe (Online)
 
 # Main Event Rulebook
 
@@ -61,4 +58,4 @@ Location: Europe (Online) for online part of tournament, Moscow (Russia) for LAN
 # Important
 
 - Registered teams will have 72 hours to complete the payment to secure their spot. If teams failed to complete payment in time, slot will be forwarded to the next registered team. 
-- Registration deadline - 25th of October 2026
+- Registration deadline - 23th of December 2026
